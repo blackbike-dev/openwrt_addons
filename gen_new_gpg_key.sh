@@ -1,5 +1,5 @@
 #!/bin/bash
-mkdir -p leys/gpg
+mkdir -p keys/gpg
 PWSIZE=16
 PW=$(echo $(cat /dev/urandom 2>/dev/null | head -n 8 | md5sum | cut -c 1-${PWSIZE}))
 FINGERPRINT=
